@@ -6,7 +6,7 @@ Here we will guide you on understanding its properties and possible values.
 ### [Essential Settings](#essential-settings1)
 
   - [maxPlayers](#maxPlayers)
-  - [onyPremium](#onyPremium)
+  - [onlyPremium](#onlyPremium)
   - [eulaCheck](#eulaCheck)
 
 ### [World Settings](#world-settings-1)
@@ -38,7 +38,7 @@ When the server reaches this amount of players online, players trying to join wi
 
 <hr>
 
-### `onyPremium`
+### `onlyPremium`
 
 This should be `true` if the server should only allow premium clients to join the server, or `false` if both premium
 and cracked clients are allowed to join.
