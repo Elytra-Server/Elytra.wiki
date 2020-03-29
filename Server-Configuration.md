@@ -47,7 +47,7 @@ and cracked clients are allowed to join.
 
 ##### Example: 
 ```json
-"onyPremium": true
+"onlyPremium": true
 ```
 
 <hr>
