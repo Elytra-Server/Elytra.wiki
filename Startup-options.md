@@ -30,7 +30,7 @@ See the current supported minecraft and protocol versions.
 
 ##### Example: 
 ```shell
-$ java -jar elytra-sdk.jar --help
+$ java -jar elytra-sdk.jar --version
 Minecraft Version: 1.15.2
 Protocol Version: 578
 ```
